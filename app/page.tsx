@@ -84,7 +84,7 @@ export default function Home() {
         </div>
         <div className="pc-hero-visual" id="platform">
           <div className="pc-visual-top"><span className="pc-live-dot" /> PRO CORPORATE <span>OPERATIONS OVERVIEW</span></div>
-          <img src={asset("/images/product-dashboard.png")} alt="ProCorporate operations dashboard with portfolio metrics and repayment calendar" />
+          <img src={asset("/images/landing-team.webp")} alt="A lending team working with customers" />
           <div className="pc-float-card"><span className="pc-float-icon"><BarChart3 size={20} /></span><span><small>ONE CONNECTED WORKSPACE</small><strong>See the full picture</strong></span><span className="pc-float-arrow"><ArrowRight size={18} /></span></div>
         </div>
       </section>
@@ -103,7 +103,7 @@ export default function Home() {
 
       <section className="pc-showcase">
         <div className="pc-showcase-copy"><p className="pc-eyebrow pc-eyebrow-light"><span /> DESIGNED FOR DAILY OPERATIONS</p><h2>Know what’s happening across your portfolio.</h2><p>Bring the information your team needs into a practical operating view, from an application waiting for review to repayments that need follow-up.</p><ul><li><Check /> See application and loan activity together</li><li><Check /> Monitor repayment progress and collections</li><li><Check /> Give managers clear reporting to work from</li></ul><a className="pc-button pc-button-gold" href="#contact">Talk through your workflow <ArrowRight size={18} /></a></div>
-        <div className="pc-showcase-image"><img src={asset("/images/product-repayments.png")} alt="ProCorporate repayments workspace with balances and monthly projections" /><div className="pc-image-caption"><span>REPAYMENTS & COLLECTIONS</span><ArrowRight size={18} /></div></div>
+        <div className="pc-showcase-image"><img src={asset("/images/consultation.webp")} alt="A representative consulting with a customer" /><div className="pc-image-caption"><span>SUPPORTING DAILY OPERATIONS</span><ArrowRight size={18} /></div></div>
       </section>
 
       <section className="pc-workflow" id="how-it-works">
@@ -113,7 +113,7 @@ export default function Home() {
 
       <section className="pc-modules"><div className="pc-modules-heading"><div><p className="pc-eyebrow">A PRACTICAL TOOLKIT</p><h2>One platform.<br /><em>Connected modules.</em></h2></div><p>Set up a foundation for the workflows your team manages every day, with room to tailor the system to your institution.</p></div><div className="pc-module-list">{modules.map((module, i) => <div key={module}><span>0{i + 1}</span><strong>{module}</strong><ArrowRight size={17} /></div>)}</div><div className="pc-module-note"><LockKeyhole size={18} /><span>Roles, permissions and audit logs help support accountable operations.</span></div></section>
 
-      <section className="pc-proof-section"><div className="pc-proof-image"><img src={asset("/images/product-applications.png")} alt="ProCorporate application workspace with search and review filters" /></div><div className="pc-proof-copy"><p className="pc-eyebrow">IN USE WITH LENDING TEAMS</p><h2>Built for real lending operations.</h2><p>ProCorporate is currently used in connection with Renmal Capital Limited, where the public website can feed customer interest and applications into the internal operations workflow.</p><div className="pc-client"><Building2 size={20} /><span><small>CURRENT IMPLEMENTATION</small><strong>Renmal Capital Limited</strong></span><ArrowRight size={17} /></div><p className="pc-footnote">Each deployment can be configured around an institution’s branding, processes and website connection.</p></div></section>
+      <section className="pc-proof-section"><div className="pc-proof-image"><img src={asset("/images/loan-request.webp")} alt="A customer discussing a lending request with a representative" /></div><div className="pc-proof-copy"><p className="pc-eyebrow">IN USE WITH LENDING TEAMS</p><h2>Built for real lending operations.</h2><p>ProCorporate is currently used in connection with Renmal Capital Limited, where the public website can feed customer interest and applications into the internal operations workflow.</p><div className="pc-client"><Building2 size={20} /><span><small>CURRENT IMPLEMENTATION</small><strong>Renmal Capital Limited</strong></span><ArrowRight size={17} /></div><p className="pc-footnote">Each deployment can be configured around an institution’s branding, processes and website connection.</p></div></section>
 
       <section className="pc-cta" id="contact"><div className="pc-cta-orbit pc-orbit-one"/><div className="pc-cta-orbit pc-orbit-two"/><div className="pc-cta-content"><p className="pc-eyebrow pc-eyebrow-light"><span /> YOUR OPERATIONS, CONNECTED</p><h2>Let’s shape a better<br />way to manage lending.</h2><p>See how ProCorporate could fit your institution’s workflows, reporting needs and customer application channels.</p><a className="pc-button pc-button-gold" href="mailto:ngowelak@gmail.com?subject=ProCorporate%20platform%20discussion">Book a product conversation <ArrowRight size={18} /></a></div><div className="pc-cta-contact"><span>START A CONVERSATION</span><a href="mailto:ngowelak@gmail.com">ngowelak@gmail.com</a><a href="tel:+265882549277">+265 882 549 277</a><a href="tel:+265981954171">+265 981 954 171</a></div></section>
 
