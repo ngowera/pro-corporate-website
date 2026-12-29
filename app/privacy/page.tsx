@@ -24,7 +24,7 @@ export default function PrivacyPage() {
         <section><span>07</span><div><h2>Your choices and questions</h2><p>You can contact us to ask about information you provided directly through this website or to request correction or deletion where applicable. If your information is held by a microfinance institution using ProCorporate, please contact that institution first; it can direct requests about its customer records.</p><p>For privacy questions, email <a href="mailto:ngowelak@gmail.com">ngowelak@gmail.com</a> or call <a href="tel:+265882549277">+265 882 549 277</a>.</p></div></section>
         <section><span>08</span><div><h2>Updates to this policy</h2><p>This policy may be updated as the website or platform changes. The current version and its update date will be published on this page.</p></div></section>
       </article>
-      <footer className="pc-legal-footer"><Link className="pc-brand pc-footer-brand" href="/"><span className="pc-brand-mark"><span /></span><span>pro<span className="pc-brand-light">corporate</span></span></Link><div><Link href="/privacy" aria-current="page">Privacy Policy</Link><Link href="/terms">Terms of Use</Link><Link href="/">Home</Link></div><span>© {new Date().getFullYear()} ProCorporate · A product by Afrisoft</span></footer>
+      <footer className="pc-legal-footer"><Link className="pc-brand pc-footer-brand" href="/"><span className="pc-brand-mark"><span /></span><span>pro<span className="pc-brand-light">corporate</span></span></Link><div><Link href="/privacy" aria-current="page">Privacy Policy</Link><Link href="/terms">Terms of Use</Link><Link href="/">Home</Link></div><span>© {new Date().getFullYear()} ProCorporate · Developed by Nyenyezi Technologies</span></footer>
     </main>
   );
 }

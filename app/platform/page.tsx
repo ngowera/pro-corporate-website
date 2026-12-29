@@ -233,7 +233,7 @@ export default function PlatformPage() {
           <Link href="/#how-it-works">How it works</Link>
           <Link href="/#contact">Contact</Link>
         </div>
-        <span className="pc-copyright">© {new Date().getFullYear()} ProCorporate · A product by Afrisoft</span>
+        <span className="pc-copyright">© {new Date().getFullYear()} ProCorporate · Developed by Nyenyezi Technologies</span>
         <div className="pc-legal-links">
           <Link href="/privacy/">Privacy Policy</Link>
           <Link href="/terms/">Terms of Use</Link>

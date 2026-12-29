@@ -26,7 +26,7 @@ export default function TermsPage() {
         <section><span>09</span><div><h2>Suspension and termination</h2><p>Access may be suspended where reasonably necessary to protect users, the service or information, address misuse, or comply with law. Platform access can be ended in accordance with the relevant service agreement. Institutions should follow their agreed export and transition process for records when service ends.</p></div></section>
         <section><span>10</span><div><h2>Questions and updates</h2><p>For questions about these terms or a platform discussion, contact <a href="mailto:ngowelak@gmail.com">ngowelak@gmail.com</a> or call <a href="tel:+265882549277">+265 882 549 277</a>. These terms may be updated from time to time; the current version and its date will appear here.</p></div></section>
       </article>
-      <footer className="pc-legal-footer"><Link className="pc-brand pc-footer-brand" href="/"><span className="pc-brand-mark"><span /></span><span>pro<span className="pc-brand-light">corporate</span></span></Link><div><Link href="/privacy">Privacy Policy</Link><Link href="/terms" aria-current="page">Terms of Use</Link><Link href="/">Home</Link></div><span>© {new Date().getFullYear()} ProCorporate · A product by Afrisoft</span></footer>
+      <footer className="pc-legal-footer"><Link className="pc-brand pc-footer-brand" href="/"><span className="pc-brand-mark"><span /></span><span>pro<span className="pc-brand-light">corporate</span></span></Link><div><Link href="/privacy">Privacy Policy</Link><Link href="/terms" aria-current="page">Terms of Use</Link><Link href="/">Home</Link></div><span>© {new Date().getFullYear()} ProCorporate · Developed by Nyenyezi Technologies</span></footer>
     </main>
   );
 }

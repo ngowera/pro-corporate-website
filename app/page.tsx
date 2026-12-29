@@ -15,6 +15,7 @@ import Link from "next/link";
 const basePath = process.env.NEXT_PUBLIC_BASE_PATH || "";
 const asset = (path: string) => `${basePath}${path}`;
 const androidDownloadUrl = "https://pro-corporate.en.uptodown.com/android";
+const whatsappUrl = "https://wa.me/265882549277";
 
 const capabilities = [
   {
@@ -44,12 +45,36 @@ const capabilities = [
 ];
 
 const modules = [
-  "Applications",
-  "Customers",
-  "Loans & repayments",
-  "Collections",
-  "Accounting & operations",
-  "Reports & audit logs",
+  {
+    title: "Applications",
+    description:
+      "Create, review and inspect borrower applications, then move them through your approval workflow.",
+  },
+  {
+    title: "Customers",
+    description:
+      "Keep borrower profiles, credit history and individual account records together for your team.",
+  },
+  {
+    title: "Loans & repayments",
+    description:
+      "Track loan terms and schedules, record repayments, and manage extensions or restructures.",
+  },
+  {
+    title: "Collections",
+    description:
+      "Follow overdue accounts through collection cases, with case tracking and configurable penalties.",
+  },
+  {
+    title: "Accounting & operations",
+    description:
+      "Coordinate ledger activity, branches, staff assignments and day-to-day operations.",
+  },
+  {
+    title: "Reports & audit logs",
+    description:
+      "Review portfolio, collection and revenue trends while keeping an accountable activity history.",
+  },
 ];
 
 const trustedOrganizations = [
@@ -117,7 +142,28 @@ export default function Home() {
         <div className="pc-steps"><article><span>01</span><div><h3>Capture</h3><p>Receive applications from your website or record them with staff-assisted entry.</p></div><ArrowRight /></article><article><span>02</span><div><h3>Review & manage</h3><p>Move requests through review and approval while keeping customer and loan details together.</p></div><ArrowRight /></article><article><span>03</span><div><h3>Track & learn</h3><p>Record repayments, follow collections and use reports to understand portfolio performance.</p></div><ArrowRight /></article></div>
       </section>
 
-      <section className="pc-modules"><div className="pc-modules-heading"><div><p className="pc-eyebrow">A PRACTICAL TOOLKIT</p><h2>One platform.<br /><em>Connected modules.</em></h2></div><p>Set up a foundation for the workflows your team manages every day, with room to tailor the system to your institution.</p></div><div className="pc-module-list">{modules.map((module, i) => <div key={module}><span>0{i + 1}</span><strong>{module}</strong><ArrowRight size={17} /></div>)}</div><div className="pc-module-note"><LockKeyhole size={18} /><span>Roles, permissions and audit logs help support accountable operations.</span></div></section>
+      <section className="pc-modules">
+        <div className="pc-modules-heading">
+          <div>
+            <p className="pc-eyebrow">A PRACTICAL TOOLKIT</p>
+            <h2>One platform.<br /><em>Connected modules.</em></h2>
+          </div>
+          <p>Choose a module to learn more about the workflows your team can manage.</p>
+        </div>
+        <div className="pc-module-list">
+          {modules.map(({ title, description }, i) => (
+            <details className="pc-module-item" key={title}>
+              <summary className="pc-module-trigger">
+                <span>0{i + 1}</span>
+                <strong>{title}</strong>
+                <ArrowRight className="pc-module-chevron" size={17} aria-hidden="true" />
+              </summary>
+              <p className="pc-module-description">{description}</p>
+            </details>
+          ))}
+        </div>
+        <div className="pc-module-note"><LockKeyhole size={18} /><span>Roles, permissions and audit logs help support accountable operations.</span></div>
+      </section>
 
       <section className="pc-proof-section">
         <div className="pc-proof-image">
@@ -200,9 +246,9 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="pc-cta" id="contact"><div className="pc-cta-orbit pc-orbit-one"/><div className="pc-cta-orbit pc-orbit-two"/><div className="pc-cta-content"><p className="pc-eyebrow pc-eyebrow-light"><span /> YOUR OPERATIONS, CONNECTED</p><h2>Let’s shape a better<br />way to manage lending.</h2><p>See how ProCorporate could fit your institution’s workflows, reporting needs and customer application channels.</p><a className="pc-button pc-button-gold" href="mailto:ngowelak@gmail.com?subject=ProCorporate%20platform%20discussion">Book a product conversation <ArrowRight size={18} /></a></div><div className="pc-cta-contact"><span>START A CONVERSATION</span><a href="mailto:ngowelak@gmail.com">ngowelak@gmail.com</a><a href="tel:+265882549277">+265 882 549 277</a><a href="tel:+265981954171">+265 981 954 171</a></div></section>
+      <section className="pc-cta" id="contact"><div className="pc-cta-orbit pc-orbit-one"/><div className="pc-cta-orbit pc-orbit-two"/><div className="pc-cta-content"><p className="pc-eyebrow pc-eyebrow-light"><span /> YOUR OPERATIONS, CONNECTED</p><h2>Let’s shape a better<br />way to manage lending.</h2><p>See how ProCorporate could fit your institution’s workflows, reporting needs and customer application channels.</p><a className="pc-button pc-button-gold" href={whatsappUrl} title="Book a conversation on WhatsApp" target="_blank" rel="noopener noreferrer">Book a conversation on WhatsApp <ArrowRight size={18} /></a></div><div className="pc-cta-contact"><span>START A CONVERSATION</span><a href="mailto:ngowelak@gmail.com">ngowelak@gmail.com</a><a href={whatsappUrl} aria-label="Chat with ProCorporate on WhatsApp at 0882549277" target="_blank" rel="noopener noreferrer">WhatsApp: 0882549277</a><a href="tel:+265981954171">+265 981 954 171</a></div></section>
 
-      <footer className="pc-footer"><a className="pc-brand pc-footer-brand" href="#top"><span className="pc-brand-mark"><span /></span><span>pro<span className="pc-brand-light">corporate</span></span></a><p>Digital operations for microfinance institutions.</p><div className="pc-footer-links"><Link href="/platform/">Platform</Link><a href="#capabilities">Capabilities</a><a href="#how-it-works">How it works</a><a href="#contact">Contact</a></div><span className="pc-copyright">© {new Date().getFullYear()} ProCorporate · A product by Afrisoft</span><div className="pc-legal-links"><Link href="/privacy/">Privacy Policy</Link><Link href="/terms/">Terms of Use</Link></div></footer>
+      <footer className="pc-footer"><a className="pc-brand pc-footer-brand" href="#top"><span className="pc-brand-mark"><span /></span><span>pro<span className="pc-brand-light">corporate</span></span></a><p>Digital operations for microfinance institutions.</p><div className="pc-footer-links"><Link href="/platform/">Platform</Link><a href="#capabilities">Capabilities</a><a href="#how-it-works">How it works</a><a href="#contact">Contact</a></div><span className="pc-copyright">© {new Date().getFullYear()} ProCorporate · Developed by Nyenyezi Technologies</span><div className="pc-legal-links"><Link href="/privacy/">Privacy Policy</Link><Link href="/terms/">Terms of Use</Link></div></footer>
     </main>
   );
 }
