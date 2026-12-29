@@ -11,6 +11,7 @@ import {
   UsersRound,
 } from "lucide-react";
 import Link from "next/link";
+import Image from "next/image";
 
 const androidDownloadUrl = "https://pro-corporate.en.uptodown.com/android";
 
@@ -188,13 +189,28 @@ export default function PlatformPage() {
               <h2>{title}</h2>
               <p>{summary}</p>
             </div>
-            <div className="pc-platform-feature-grid">
-              {features.map(({ title: featureTitle, description }) => (
-                <section className="pc-platform-feature" key={featureTitle}>
-                  <h3>{featureTitle}</h3>
-                  <p>{description}</p>
-                </section>
-              ))}
+            <div className="pc-platform-feature-content">
+              <div className="pc-platform-feature-grid">
+                {features.map(({ title: featureTitle, description }) => (
+                  <section className="pc-platform-feature" key={featureTitle}>
+                    <h3>{featureTitle}</h3>
+                    <p>{description}</p>
+                  </section>
+                ))}
+              </div>
+              {id === "lending" && (
+                <figure className="pc-platform-preview">
+                  <Image
+                    src="/images/repayment-collections-overview.jpeg"
+                    alt="ProCorporate repayment dashboard showing expected and collected amounts, remaining balance, collection rate, and payment filters"
+                    width={715}
+                    height={817}
+                    loading="lazy"
+                    unoptimized
+                  />
+                  <figcaption>Repayment overview and collection activity</figcaption>
+                </figure>
+              )}
             </div>
           </article>
         ))}
